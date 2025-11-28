@@ -1,0 +1,2 @@
+Hail - Freeze system apps using Shizuku(After Connecting to shizuku Wireless debugging
+Frdoid - Debugging APPS
